@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+
+:root {
+  --primary: #3b82f6;
+  --primary-dark: #1d4ed8;
+  --primary-light: rgba(59, 130, 246, 0.1);
+  --accent: #8b5cf6;
+}
